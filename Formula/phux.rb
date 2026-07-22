@@ -3,10 +3,10 @@
 class Phux < Formula
   desc "Libghostty-backed terminal control plane (not tmux)"
   homepage "https://github.com/phall1/phux"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/phall1/phux/releases/download/v0.3.0/phux-v0.3.0-aarch64-apple-darwin.tar.gz"
-  sha256 "c83cac08154c542530a70f11dceefb1b7108516de33e18d50f50035d1acc9b7d"
+  url "https://github.com/phall1/phux/releases/download/v0.3.1/phux-v0.3.1-aarch64-apple-darwin.tar.gz"
+  sha256 "749cb11164181a91d104108b17138eba2f7a6791f6148e719a751abaa342c6cf"
 
   on_macos do
     depends_on arch: :arm64
@@ -14,12 +14,12 @@ class Phux < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/phall1/phux/releases/download/v0.3.0/phux-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5062829fd0ead2033e01e1f649d9e3a949dfe32a4f860f01c32a43daa58f9bb7"
+      url "https://github.com/phall1/phux/releases/download/v0.3.1/phux-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f29f669510263d3d8def3bfcee403f3f57a12b12b5d3f630e883f6b108096d3e"
     end
     on_arm do
-      url "https://github.com/phall1/phux/releases/download/v0.3.0/phux-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "97ea5921810e3e4356b6e71eecb658aedbd7e146e7ccac4f3eb188783ddfb382"
+      url "https://github.com/phall1/phux/releases/download/v0.3.1/phux-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fd3e1829dea2c5243cb9871f7ba214e819119c3bcd15c13e80fd34e492d8b787"
     end
   end
 
